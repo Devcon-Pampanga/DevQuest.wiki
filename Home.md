@@ -21,6 +21,7 @@ DevQuest fixes that. Every contribution a volunteer makes is mapped to a real DE
 | Page | Description |
 |---|---|
 | [Project Overview](Project-Overview) | Full product spec — roles, pages, flows, data models, design system |
+| [FAQ](FAQ) | Common questions for volunteers, coordinators, and contributors |
 
 ### Quick Reference
 
