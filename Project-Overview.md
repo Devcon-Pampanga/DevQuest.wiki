@@ -1,6 +1,8 @@
 # DevQuest — Project Overview
 **Version:** 4.0
+
 **Last Updated:** April 2026
+
 **Track:** Cabalen Connect — DevCon Pampanga Hackathon
 
 ---
@@ -27,7 +29,9 @@
 ## 1. Project Overview
 
 **Product Name:** DevQuest
+
 **Tagline:** Turn your volunteer work into your career.
+
 **One-liner:** DevQuest is an open-source career progression platform that transforms DEVCON Kids volunteer work into verifiable professional milestones through structured quest lines, tracked contributions, and exportable portfolios.
 
 ### Problem Statement
@@ -161,6 +165,7 @@ Milestones within each tier are the quests a volunteer must complete before bein
 
 ### 📚 Lead Learners
 *The largest volunteer team — deliver the learning experiences central to the program.*
+
 **Team color:** `#F5C518` (Yellow)
 
 | Tier | Quest | Verification Type |
@@ -177,6 +182,7 @@ Milestones within each tier are the quests a volunteer must complete before bein
 
 ### 🎨 Creatives
 *Produce artwork and design assets to support DEVCON Kids events.*
+
 **Team color:** `#9333EA` (Purple)
 
 | Tier | Quest | Verification Type |
@@ -194,6 +200,7 @@ Milestones within each tier are the quests a volunteer must complete before bein
 
 ### 🤝 People & Culture
 *Recruit volunteers and keep volunteer engagement high.*
+
 **Team color:** `#F97316` (Orange)
 
 | Tier | Quest | Verification Type |
